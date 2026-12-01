@@ -1,0 +1,530 @@
+
+/* ---------- COASTAL DESIGN SYSTEM ---------- */
+
+.app-shell {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  color: #193f36;
+
+  background:
+    radial-gradient(ellipse at 5% 20%, #d9eee3 0%, transparent 34%),
+    radial-gradient(ellipse at 92% 75%, #d7ebe2 0%, transparent 33%),
+    linear-gradient(135deg, #f5f8f3 0%, #edf5ef 50%, #f8f6ed 100%);
+}
+
+/* Decorative background circles */
+
+.app-shell::before,
+.app-shell::after {
+  content: "";
+  position: absolute;
+  border: 1px solid #6da99420;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.app-shell::before {
+  width: 450px;
+  height: 450px;
+  top: 100px;
+  left: -270px;
+}
+
+.app-shell::after {
+  width: 550px;
+  height: 550px;
+  bottom: -300px;
+  right: -250px;
+}
+
+/* ---------- HEADER ---------- */
+
+.topbar {
+  min-height: 76px;
+  position: relative;
+  z-index: 2;
+  background: #ffffffed;
+  border-bottom: 1px solid #e4ece5;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 5%;
+  gap: 20px;
+  backdrop-filter: blur(12px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.brand-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #dff1e8;
+  color: #13816d;
+}
+
+.brand-highlight {
+  color: #168875;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.coastal-label {
+  color: #82968b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.language-switch {
+  border: 1px solid #d9e6dc;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: white;
+  color: #173d35;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* ---------- MAIN LAYOUT ---------- */
+
+.main-layout {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 65px 35px;
+
+  display: grid;
+  grid-template-columns: 1fr 470px;
+  gap: 75px;
+  align-items: center;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- WELCOME SECTION ---------- */
+
+.welcome-panel {
+  position: relative;
+}
+
+.eyebrow {
+  color: #168875;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.welcome-panel h1 {
+  max-width: 620px;
+  margin: 22px 0 18px;
+
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  color: #193f36;
+}
+
+.intro-text {
+  max-width: 530px;
+  color: #667e75;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* ---------- FISH MARKET ILLUSTRATION ---------- */
+
+.market-illustration {
+  min-height: 220px;
+  margin: 32px 0;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+
+  border: 1px solid #c7e5d6;
+  border-radius: 24px;
+
+  background:
+    radial-gradient(circle at 80% 20%, #ffffff70 0 3px, transparent 4px),
+    radial-gradient(circle at 15% 70%, #ffffff60 0 4px, transparent 5px),
+    linear-gradient(135deg, #d9eee3, #b5ddd0);
+
+  box-shadow: 0 12px 30px #28634a0c;
+}
+
+.illustration-sun {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  top: 25px;
+  right: 60px;
+  border-radius: 50%;
+  background: #e7c78d;
+  opacity: 0.8;
+}
+
+.illustration-bird {
+  position: absolute;
+  color: #5b9584;
+  font-size: 30px;
+}
+
+.bird-one {
+  top: 35px;
+  left: 23%;
+}
+
+.bird-two {
+  top: 65px;
+  left: 34%;
+  font-size: 22px;
+}
+
+.illustration-scene {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+
+.fish-basket {
+  display: grid;
+  place-items: center;
+  margin: 10px;
+  padding: 6px 16px;
+
+  background: #fff9ed;
+  border: 1px solid #efe1c9;
+  border-radius: 18px;
+
+  box-shadow: 0 8px 20px #315e4c20;
+}
+
+.illustration-ground {
+  width: 100%;
+  height: 25px;
+  background: #8cbca3;
+  opacity: 0.45;
+}
+
+.illustration-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+
+  padding: 12px;
+  color: #245c4e;
+}
+
+.illustration-caption strong {
+  font-size: 14px;
+}
+
+.illustration-caption span {
+  color: #55776d;
+  font-size: 11px;
+}
+
+/* ---------- FEATURES ---------- */
+
+.feature-list {
+  display: grid;
+  gap: 20px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.feature-icon {
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  color: #16816e;
+  background: linear-gradient(145deg, #e2f3e9, #d3eae0);
+  border: 1px solid #cce5d8;
+  border-radius: 17px;
+
+  box-shadow: 0 5px 14px #245b4410;
+}
+
+.feature-content h3 {
+  margin-bottom: 4px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #21493e;
+}
+
+.feature-content p {
+  color: #72867e;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ---------- REGISTRATION CARD ---------- */
+
+.registration-card {
+  padding: 38px;
+  background: #ffffff;
+  border: 1px solid #e4ece5;
+  border-radius: 24px;
+
+  box-shadow:
+    0 20px 60px #244f3b0c,
+    0 3px 12px #244f3b08;
+}
+
+.card-heading h2 {
+  margin: 14px 0 8px;
+  font-size: 28px;
+  color: #193f36;
+}
+
+.card-heading p {
+  margin-bottom: 27px;
+  color: #7c8d86;
+  font-size: 14px;
+}
+
+/* ---------- FORM ---------- */
+
+.registration-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.registration-card label {
+  margin: 0 0 8px;
+  color: #31574d;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.registration-card input,
+.registration-card form select {
+  width: 100%;
+  min-height: 53px;
+  padding: 0 15px;
+  margin-bottom: 19px;
+
+  border: 1px solid #dce8df;
+  border-radius: 11px;
+
+  outline: none;
+  background: #fbfdfb;
+  color: #244b40;
+
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.registration-card input:focus,
+.registration-card form select:focus {
+  border-color: #218c78;
+  box-shadow: 0 0 0 3px #218c781a;
+}
+
+.registration-card input::placeholder {
+  color: #a0ada6;
+}
+
+/* ---------- REGISTER BUTTON ---------- */
+
+.registration-card button {
+  min-height: 54px;
+  margin-top: 8px;
+  padding: 10px 18px;
+
+  border: none;
+  border-radius: 11px;
+
+  background: linear-gradient(135deg, #16816e, #116b5c);
+  color: white;
+
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.registration-card button:hover {
+  background: linear-gradient(135deg, #106b5b, #0d594d);
+  transform: translateY(-1px);
+  box-shadow: 0 7px 16px #16816e25;
+}
+
+.registration-card button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+  transform: none;
+}
+
+/* ---------- FEEDBACK ---------- */
+
+.form-message {
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.form-message.success {
+  background: #e7f6ed;
+  color: #176943;
+}
+
+.form-message.error {
+  background: #fff0ed;
+  color: #ad3c2c;
+}
+
+.privacy-note {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+
+  margin-top: 22px;
+  color: #71857c;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.privacy-note svg {
+  flex-shrink: 0;
+  color: #168875;
+}
+
+.help-text {
+  margin-top: 17px;
+  color: #7c8d86;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ---------- FOOTER ---------- */
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+
+  padding: 20px;
+  color: #82948a;
+  font-size: 11px;
+}
+
+.footer span:first-child {
+  color: #168875;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 900px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    max-width: 650px;
+    padding: 45px 22px;
+  }
+
+  .welcome-panel h1 {
+    font-size: 42px;
+  }
+
+  .market-illustration {
+    min-height: 190px;
+  }
+}
+
+@media (max-width: 520px) {
+  .topbar {
+    padding: 12px 16px;
+  }
+
+  .brand {
+    font-size: 21px;
+  }
+
+  .brand-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .coastal-label {
+    display: none;
+  }
+
+  .topbar-right {
+    gap: 8px;
+  }
+
+  .language-switch {
+    padding: 9px;
+    font-size: 12px;
+  }
+
+  .main-layout {
+    padding: 32px 16px;
+  }
+
+  .welcome-panel h1 {
+    font-size: 36px;
+    letter-spacing: -1px;
+  }
+
+  .intro-text {
+    font-size: 15px;
+  }
+
+  .registration-card {
+    padding: 25px 20px;
+  }
+
+  .card-heading h2 {
+    font-size: 24px;
+  }
+
+  .footer {
+    text-align: center;
+    flex-direction: column;
+    gap: 7px;
+  }
+}
+
